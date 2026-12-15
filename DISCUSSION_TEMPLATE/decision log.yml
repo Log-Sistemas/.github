@@ -1,56 +1,38 @@
-title: "[General] "
-labels: ["General Introduction"]
+title: "[Decisão] "
+labels: ["decision log"]
 body:
   - type: markdown
     attributes:
       value: |
-        This is text that will show up in the template!
+        Registre uma decisão técnica para que quem chegar depois entenda o porquê.
   - type: textarea
-  id: improvements
-  attributes:
-    label: Top 3 improvements
-    description: "What are the top 3 improvements we could make to this project?"
-    value: |
-      1.
-      2.
-      3.
-      ...
-    render: bash
-  validations:
-    required: true
-  - type: markdown
+    id: contexto
     attributes:
-      value: |
-        ## Markdown header
-        And some more markdown
-  - type: input
-    id: has-id
-    attributes:
-      label: Suggestions
-      description: A description about suggestions to help you
+      label: Contexto
+      description: Qual é o problema e por que precisamos decidir agora?
     validations:
       required: true
-  - type: dropdown
-  id: download
-  attributes:
-    label: Which area of this project could be most improved?
-    options:
-      - Documentation
-      - Pull request review time
-      - Bug fix time
-      - Release cadence
-  validations:
-    required: true
-  - type: checkboxes
+  - type: textarea
+    id: opcoes
     attributes:
-      label: Check that box!
-      options:
-        - label: This one!
-          required: true
-        - label: I won't stop you if you check this one, too
-  - type: markdown
-    attributes:
+      label: Opções consideradas
+      description: Cada opção com prós e contras.
       value: |
-        ### The thrilling conclusion
-        _to our template_
-      
+        1.
+        2.
+    validations:
+      required: true
+  - type: textarea
+    id: decisao
+    attributes:
+      label: Decisão
+      description: O que foi decidido e por quê.
+    validations:
+      required: true
+  - type: textarea
+    id: consequencias
+    attributes:
+      label: Consequências
+      description: O que fica mais fácil, o que fica mais difícil e quando revisar esta decisão.
+    validations:
+      required: false

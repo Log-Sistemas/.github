@@ -17,4 +17,3 @@ Special repository of the **Log-Sistemas** organisation. GitHub uses what is her
 
 1. Create a branch and open a pull request.
 2. Keep the Portuguese and English versions in step.
-3. The internal profile, visible to members only, lives in [`.github-private`](https://github.com/Log-Sistemas/.github-private).

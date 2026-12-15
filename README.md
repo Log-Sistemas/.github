@@ -17,4 +17,3 @@ Repositório especial da organização **Log-Sistemas**. O GitHub usa o que est�
 
 1. Crie uma branch e abra um pull request.
 2. Mantenha as versões em português e em inglês com o mesmo conteúdo.
-3. O perfil interno, visível só para membros, fica em [`.github-private`](https://github.com/Log-Sistemas/.github-private).
